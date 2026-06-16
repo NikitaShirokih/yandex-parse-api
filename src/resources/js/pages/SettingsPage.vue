@@ -2,7 +2,7 @@
     <div class="min-h-screen bg-gray-100">
         <!-- Navbar -->
         <nav class="bg-white shadow-sm px-6 py-4 flex items-center justify-between">
-            <h1 class="text-xl font-semibold text-gray-800">Настройки</h1>
+            <h1 class="text-xl font-semibold text-gray-800">Компании</h1>
             <div class="flex items-center gap-4">
                 <router-link to="/dashboard" class="text-sm text-blue-600 hover:underline">← Дашборд</router-link>
                 <button @click="handleLogout" class="text-sm text-red-500 hover:underline">Выйти</button>

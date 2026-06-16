@@ -4,7 +4,7 @@
         <nav class="bg-white shadow-sm px-6 py-4 flex items-center justify-between">
             <h1 class="text-xl font-semibold text-gray-800">Яндекс.Отзывы</h1>
             <div class="flex items-center gap-4">
-                <router-link to="/settings" class="text-sm text-blue-600 hover:underline">Настройки</router-link>
+                <router-link to="/settings" class="text-sm text-blue-600 hover:underline">Компании</router-link>
                 <button @click="handleLogout" class="text-sm text-red-500 hover:underline">Выйти</button>
             </div>
         </nav>
@@ -17,7 +17,7 @@
 
                 <div v-if="orgsLoading" class="text-gray-400 text-sm">Загрузка...</div>
                 <div v-else-if="organizations.length === 0" class="text-gray-400 text-sm">
-                    Нет организаций. Добавьте их в <router-link to="/settings" class="text-blue-500 hover:underline">настройках</router-link>.
+                    Нет организаций. Добавьте их в <router-link to="/settings" class="text-blue-500 hover:underline">компаниях</router-link>.
                 </div>
                 <div v-else class="space-y-3">
                     <div
