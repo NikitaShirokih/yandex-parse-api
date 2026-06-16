@@ -1,0 +1,10 @@
+{
+  "name": "yandex-reviews-parser",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.0",
+    "ioredis": "^5.11.1",
+    "puppeteer-core": "^22.0.0"
+  }
+}
