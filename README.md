@@ -24,8 +24,11 @@ cd yandex-reviews
 cp .env.example .env        # заполнить переменные
 make up
 
-Email: admin@admin.com
-Password: password
+Креды:
+Email: admin@example.com
+Пароль: password
+
+p/s: парсинг идет какое-то время
 
 Чтобы доработал: Retry-очередь — повторные попытки при падении парсера
 Тесты — Feature-тесты Laravel + unit-тесты парсера
